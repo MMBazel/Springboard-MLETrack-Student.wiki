@@ -10,8 +10,9 @@ My name is Mikiko Bazeley and this is my repo wiki for the Springboard Machine L
 All of the documentation, code, and notes can be found here, as well as links to other resources I found helpful for successfully completing the program. 
 
 💬 Want to connect? 📫
-LinkedIn: https://www.linkedin.com/in/mikikobazeley/
-Angellist: https://angel.co/u/mikiko-bazeley
+
+* LinkedIn: https://www.linkedin.com/in/mikikobazeley/
+* Angellist: https://angel.co/u/mikiko-bazeley
 
 
 Regards,
