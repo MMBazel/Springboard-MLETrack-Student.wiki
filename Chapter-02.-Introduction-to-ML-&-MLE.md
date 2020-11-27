@@ -26,3 +26,11 @@ Come along, let's dive into the world of machine learning.
 
 ***
 
+### Ch. 2.1 - Data is Fuel
+
+In this subunit, we'll explore the relationship between data and machine learning. The machine learning revolution is a response to our increasing supply of digital gold: data. The beginning of the 21st Century coincided with the peak of the DotCom revolution and the shift towards mobile devices. Both the internet and smartphones produced a treasure trove of data, and an increase in the power of CPUs awakened a new machine learning field: deep learning. 
+
+There is a positive feedback loop between machine learning software and data, the more sophisticated our algorithms get, the more prolifically the software built upon their backs creates data. You'll see why that is shortly.
+
+
+* Working With Data: [The Ultimate Guide to Data Cleaning](https://towardsdatascience.com/the-ultimate-guide-to-data-cleaning-3969843991d4)
