@@ -7,7 +7,7 @@ Hi!
 My name is Mikiko Bazeley and this is my repo wiki for the Springboard Machine Learning Track. 
 
 
-All of the documentation, code, and notes can be found here, as well as links to other resources I found helpful for successfully completing the program. 
+All of the documentation, code, and notes can be found here, as well as links to other resources I found helpful for successfully completing the program. If you find these helpful, consider buying me a coffee!: ☕ https://www.buymeacoffee.com/mmbazel ☕
 
 💬 Want to connect? 📫
 
