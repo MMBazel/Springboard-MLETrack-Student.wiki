@@ -32,5 +32,41 @@ In this subunit, we'll explore the relationship between data and machine learnin
 
 There is a positive feedback loop between machine learning software and data, the more sophisticated our algorithms get, the more prolifically the software built upon their backs creates data. You'll see why that is shortly.
 
+#### Resources: 
 
 * Working With Data: [The Ultimate Guide to Data Cleaning](https://towardsdatascience.com/the-ultimate-guide-to-data-cleaning-3969843991d4)
+* The Rise of Big Data: [Study Examines AI Readiness: “Data is the Fuel of Machine Learning”](https://blog.seagate.com/human/study-examines-ai-readiness-data-is-the-fuel-of-machine-learning/)
+* [Introduction to the Big Data & Machine Learning Revolution Armando Gonzalez, CEO, RavenPack | September 19, 2017](https://www.springboard.com/workshops/ai-machine-learning-career-track/learn#/curriculum/17692)
+* How Big Data Relates To ML: [The Real Reason Why Google Flu Trends Got Big Data Analytics So Wrong](https://www.forbes.com/sites/teradata/2016/03/04/the-real-reason-why-google-flu-trends-got-big-data-analytics-so-wrong/?sh=5216fae337c0)
+
+
+***
+
+### Ch. 2.2 - Quick Tour of ML
+
+
+Before you go any further, we should define exactly what we mean when we say machine learning. If you collected the various definitions of machine learning floating around the amount of data points would boarder on big data (just kidding!), and many people without a technical background may misuse the term. 
+
+In this subunit, we'll clearly define machine learning, give you a tour of it's history, and how the applications for machine learning have evolved over time. There may be some unfamiliar vocabulary related to math, don't worry, you'll get more familiar with these terms as you proceed through this course and your career.
+
+#### Resources: 
+
+* A Brief History of Machine Learning: [A Brief History of Machine Learning](https://www.dataversity.net/a-brief-history-of-machine-learning/)
+
+Mankind has been obsessed with how the mechanics of learning for millennia. We have been trying to replicate human learning models in machines for most of the last century, and we are still a long way off from producing human style learning. However, we have come a long way with algorithmic learning processes. This article will give you an overview of the history of machine learning.
+
+* The Nature of Machine Learning Part 1: [The Nature of Machine Learning Part 1](https://www.youtube.com/watch?v=YulgDAaHBKw) 
+
+Machine learning is becoming more integrated with the modern world on a daily basis. Few people take the time to learn how all of this marvelous advancement came to be. This video will attempt to define machine learning, and how revolutionary it is compared to a more logic-based approach dictated by humans. It is the first in a two part video series. Note: This was a really good video worth revisiting.
+
+* The Nature of Machine Learning Part 2: [Evolutionary vs. Machine Learning (The Pattern Machine part 2)](https://www.youtube.com/watch?v=yLAwDEfzqRw)
+
+The second part of the this video series examines how machine learning algorithms draw inspiration from three kinds of intelligence, in-life learning, evolutionary learning, and abstract learning. This will lay the foundation to help you understand novel algorithms. Note: This was a really good video worth revisiting.
+
+* History of AI: [A history of machine learning](https://www.springboard.com/workshops/ai-machine-learning-career-track/learn#/curriculum/17701)
+
+Play around with this interactive map of machine learning history, made by Google. Can you identify the difference phases that top-down and bottom-up intelligence have developed? 
+
+* Different Types of ML: [Virginia Tech Fall 2015 Machine Learning](https://www.youtube.com/watch?v=3EZpHAsTRc8)
+
+Now that you have a higher level understanding of machine learning, we'll teach you about different kinds of learning and the main types of training. This video from Virginia Tech's CS program will give you a little bit of math vocabulary and talk about the differences between supervised and unsupervised learning, batch learning, and online learning. Note: This video was pretty good, need to com back and re-watch it.
