@@ -84,3 +84,15 @@ Machine learning has a smorgasbord of broad and exciting applications! One of th
 * Amazon Web Services Offerings: [A map for Machine Learning on AWS (December 2019 edition)](https://medium.com/@julsimon/a-map-for-machine-learning-on-aws-december-2019-edition-74891917954b)
 
 Amazon Web Services (AWS) has some truly cutting edge machine learning capabilities. The sheer number of options is dazzling. Take a close look at this diagram to see the learning algorithms and solutions they offer. 📝 Note: need to come back and take a ook at this.
+
+
+***
+
+### Ch. 2.3 - What Is A Good MLE?
+In this subunit, we'll explore the practical, technological, and ethical considerations that a good machine learning engineer will practice daily. 
+
+#### Resources:
+
+* Expert ML Practioner: 
+
+Machine learning engineers are problems solvers. They must master many software libraries, which often are build to train particular models in order to solve particular problems. This interview of a Kaggle grandmaster will help you understand what makes a great engineer beyond simply knowing how to use these tools.
