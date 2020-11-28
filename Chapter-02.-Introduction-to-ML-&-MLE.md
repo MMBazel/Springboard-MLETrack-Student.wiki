@@ -93,6 +93,9 @@ In this subunit, we'll explore the practical, technological, and ethical conside
 
 #### Resources:
 
-* Expert ML Practioner: 
+* The ML Process: [The Machine Learning Lifecycle](https://www.youtube.com/watch?v=ZmBUnJ7lGvQ)
 
-Machine learning engineers are problems solvers. They must master many software libraries, which often are build to train particular models in order to solve particular problems. This interview of a Kaggle grandmaster will help you understand what makes a great engineer beyond simply knowing how to use these tools.
+In this video you'll get an overview of generic the machine learning process, which will serve as a foundation for all the skills you'll need as a machine learning engineer. 
+
+*
+
