@@ -57,11 +57,11 @@ Mankind has been obsessed with how the mechanics of learning for millennia. We h
 
 * The Nature of Machine Learning Part 1: [The Nature of Machine Learning Part 1](https://www.youtube.com/watch?v=YulgDAaHBKw) 
 
-Machine learning is becoming more integrated with the modern world on a daily basis. Few people take the time to learn how all of this marvelous advancement came to be. This video will attempt to define machine learning, and how revolutionary it is compared to a more logic-based approach dictated by humans. It is the first in a two part video series. Note: This was a really good video worth revisiting.
+Machine learning is becoming more integrated with the modern world on a daily basis. Few people take the time to learn how all of this marvelous advancement came to be. This video will attempt to define machine learning, and how revolutionary it is compared to a more logic-based approach dictated by humans. It is the first in a two part video series. 📝 Note: This was a really good video worth revisiting.
 
 * The Nature of Machine Learning Part 2: [Evolutionary vs. Machine Learning (The Pattern Machine part 2)](https://www.youtube.com/watch?v=yLAwDEfzqRw)
 
-The second part of the this video series examines how machine learning algorithms draw inspiration from three kinds of intelligence, in-life learning, evolutionary learning, and abstract learning. This will lay the foundation to help you understand novel algorithms. Note: This was a really good video worth revisiting.
+The second part of the this video series examines how machine learning algorithms draw inspiration from three kinds of intelligence, in-life learning, evolutionary learning, and abstract learning. This will lay the foundation to help you understand novel algorithms. 📝 Note: This was a really good video worth revisiting.
 
 * History of AI: [A history of machine learning](https://www.springboard.com/workshops/ai-machine-learning-career-track/learn#/curriculum/17701)
 
@@ -69,7 +69,7 @@ Play around with this interactive map of machine learning history, made by Googl
 
 * Different Types of ML: [Virginia Tech Fall 2015 Machine Learning](https://www.youtube.com/watch?v=3EZpHAsTRc8)
 
-Now that you have a higher level understanding of machine learning, we'll teach you about different kinds of learning and the main types of training. This video from Virginia Tech's CS program will give you a little bit of math vocabulary and talk about the differences between supervised and unsupervised learning, batch learning, and online learning. Note: This video was pretty good, need to com back and re-watch it.
+Now that you have a higher level understanding of machine learning, we'll teach you about different kinds of learning and the main types of training. This video from Virginia Tech's CS program will give you a little bit of math vocabulary and talk about the differences between supervised and unsupervised learning, batch learning, and online learning. 📝 Note: This video was pretty good, need to com back and re-watch it.
 
 * Different Types of ML Continued: [14 Different Types of Learning in Machine Learning](https://machinelearningmastery.com/types-of-learning-in-machine-learning/)
 
@@ -79,8 +79,8 @@ This optional article gives a more in-depth overview of the concepts in the last
 
 There are lots of tough problems that ML can help solve. It is one of the many exciting things being an MLE, you will get to collaborate with expects in many different fields, from biology, to physicist, to entertainment or even economist. This article from MIT shows in detail how economist are for example leveraging ML for good.
 
-Machine learning has a smorgasbord of broad and exciting applications! One of the most exciting things about working as a machine learning engineer is collaborating with experts in different fields to solve problems that were impossible to tackle before. This article talks about how economists have leveraged machine learning for the greater good. 
+Machine learning has a smorgasbord of broad and exciting applications! One of the most exciting things about working as a machine learning engineer is collaborating with experts in different fields to solve problems that were impossible to tackle before. This article talks about how economists have leveraged machine learning for the greater good. 📝 Note: Ned to come back and listen to this.
 
 * Amazon Web Services Offerings: [A map for Machine Learning on AWS (December 2019 edition)](https://medium.com/@julsimon/a-map-for-machine-learning-on-aws-december-2019-edition-74891917954b)
 
-Amazon Web Services (AWS) has some truly cutting edge machine learning capabilities. The sheer number of options is dazzling. Take a close look at this diagram to see the learning algorithms and solutions they offer. 
+Amazon Web Services (AWS) has some truly cutting edge machine learning capabilities. The sheer number of options is dazzling. Take a close look at this diagram to see the learning algorithms and solutions they offer. 📝 Note: need to come back and take a ook at this.
