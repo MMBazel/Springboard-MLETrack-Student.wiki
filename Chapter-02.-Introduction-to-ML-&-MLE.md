@@ -79,7 +79,7 @@ This optional article gives a more in-depth overview of the concepts in the last
 
 There are lots of tough problems that ML can help solve. It is one of the many exciting things being an MLE, you will get to collaborate with expects in many different fields, from biology, to physicist, to entertainment or even economist. This article from MIT shows in detail how economist are for example leveraging ML for good.
 
-Machine learning has a smorgasbord of broad and exciting applications! One of the most exciting things about working as a machine learning engineer is collaborating with experts in different fields to solve problems that were impossible to tackle before. This article talks about how economists have leveraged machine learning for the greater good. 📝 Note: Ned to come back and listen to this.
+Machine learning has a smorgasbord of broad and exciting applications! One of the most exciting things about working as a machine learning engineer is collaborating with experts in different fields to solve problems that were impossible to tackle before. This article talks about how economists have leveraged machine learning for the greater good. 📝 Note: Need to come back and listen to this.
 
 * Amazon Web Services Offerings: [A map for Machine Learning on AWS (December 2019 edition)](https://medium.com/@julsimon/a-map-for-machine-learning-on-aws-december-2019-edition-74891917954b)
 
@@ -95,7 +95,9 @@ In this subunit, we'll explore the practical, technological, and ethical conside
 
 * The ML Process: [The Machine Learning Lifecycle](https://www.youtube.com/watch?v=ZmBUnJ7lGvQ)
 
-In this video you'll get an overview of generic the machine learning process, which will serve as a foundation for all the skills you'll need as a machine learning engineer. 
+In this video you'll get an overview of generic the machine learning process, which will serve as a foundation for all the skills you'll need as a machine learning engineer. 📝 Note: Need to come back and listen to this.
 
-*
 
+* Engineer At heart (10 pages): [Software Engineering for Machine Learning: A Case Study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf)
+
+Software engineering skills are vital to being a good MLE. You need to know how to train models on large clusters, work with hardware components optimally, and batch ETL pipelines. You'll need to build solutions that are resilient to failure, actively monitored, and well tested. Do not get scared off by the paper! This case study from Microsoft dives into the engineering tasks they have identified productizing AI/ML solutions. 📝 Note: Need to come back and read this; started notes in [Notion](https://www.notion.so/PAPER-Software-Engineering-for-Machine-Learning-A-Case-Study-61f8f6f7e8484c05ab9131ce6546ef32). 
