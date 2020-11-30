@@ -36,5 +36,5 @@ Quality data gives you quality results. Many companies will provide you with ext
 
 * Batch and Streaming Data: [Keira Zhou - Batch and Streaming Processing in the World of Data Engineering and Data Science](https://www.youtube.com/watch?v=lpXCd2dcWUE)
 
-This video compares and contrasts batching and streaming data, two ways of retrieving and processing data. These methods are vital to machine learning work, as which method you choose will dictate what kind of pipeline you build. Note: This video looks pretty interesting, should come back and re-watch.
+This video compares and contrasts batching and streaming data, two ways of retrieving and processing data. These methods are vital to machine learning work, as which method you choose will dictate what kind of pipeline you build. Note: This video looks pretty interesting, should come back and re-watch.Also potentially has an interesting demo. 
 
