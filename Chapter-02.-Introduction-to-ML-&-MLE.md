@@ -101,3 +101,8 @@ In this video you'll get an overview of generic the machine learning process, wh
 * Engineer At heart (10 pages): [Software Engineering for Machine Learning: A Case Study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf)
 
 Software engineering skills are vital to being a good MLE. You need to know how to train models on large clusters, work with hardware components optimally, and batch ETL pipelines. You'll need to build solutions that are resilient to failure, actively monitored, and well tested. Do not get scared off by the paper! This case study from Microsoft dives into the engineering tasks they have identified productizing AI/ML solutions. 📝 Note: Need to come back and read this; started notes in [Notion](https://www.notion.so/PAPER-Software-Engineering-for-Machine-Learning-A-Case-Study-61f8f6f7e8484c05ab9131ce6546ef32). 
+
+* Meet Dr. Andrew Ng: [Andrew Ng - The State of Artificial Intelligence](https://www.youtube.com/watch?v=NKpuX_yzdYs)
+
+Andrew Ng is a pioneer of machine learning and is known for his efforts to democratize ML. You must watch at least one talk from this intellectual titan, named one of Time's 100 most influential people of 2012.
+
