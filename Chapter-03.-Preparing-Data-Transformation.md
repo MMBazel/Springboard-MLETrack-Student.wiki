@@ -24,7 +24,7 @@ Data can be a dry topic, but it is of the utmost importance to machine learning 
 
 ***
 
-## Touring The Data Landscape
+## 3.1 - Touring The Data Landscape
 
 In this subunit, we'll take a look at the data landscape, through which you will blaze your machine learning trail. Data is usually not going to be in the structure you want it in. There will be defects, especially if it was not originally digitized or if you scraped the data. Besides this, there's a lot to consider about data: what format the data is in, where it comes from, how it's been processed, does the data contain temporal information, is your dataset entering the realm of big data, who the business stakeholders are, and much more. As you move through the subunit, you'll learn critical information about data and how to handle it. 
 
@@ -37,4 +37,11 @@ Quality data gives you quality results. Many companies will provide you with ext
 * Batch and Streaming Data: [Keira Zhou - Batch and Streaming Processing in the World of Data Engineering and Data Science](https://www.youtube.com/watch?v=lpXCd2dcWUE)
 
 This video compares and contrasts batching and streaming data, two ways of retrieving and processing data. These methods are vital to machine learning work, as which method you choose will dictate what kind of pipeline you build. Note: This video looks pretty interesting, should come back and re-watch.Also potentially has an interesting demo. 
+
+
+***
+
+## 3.3 - Data Collection (Data Acquisition)
+
+In this subunit, you will take a pragmatic look at some real issues in data collection. You'll look at situations that you will face in the workplace, like merging multiple data sources to solve a single problem, collecting meaningful data, and what to do when your data is insufficient. We'll also show you a few more web scraping frameworks.
 
