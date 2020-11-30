@@ -45,3 +45,13 @@ This video compares and contrasts batching and streaming data, two ways of retri
 
 In this subunit, you will take a pragmatic look at some real issues in data collection. You'll look at situations that you will face in the workplace, like merging multiple data sources to solve a single problem, collecting meaningful data, and what to do when your data is insufficient. We'll also show you a few more web scraping frameworks.
 
+### Resources
+
+* Multiple Data Sources: [Working with multiple types of Data in a single problem in Machine learning](https://towardsdatascience.com/working-with-multiple-types-of-data-in-a-single-problem-in-machine-learning-31b667930179)
+
+Often, you will be working with multiple types of data to solve a single problem. You might have to analyze image and text data to solve an image recognition problem, for instance. This article will introduce you to collecting a range of data types for holistic analysis.  Note: This is actually a really good interview question that's worth thinking about, especially how someone would architect a solution.
+
+
+* Different Web Scrapping Frameworks: [Best Open Source Web Scraping Frameworks and Tools in 2020](https://www.scrapehero.com/open-source-web-scraping-frameworks-and-tools/)
+
+ScrappingHub is far from the only tool you have available for web scraping. This resource will go over tools that return data in different formats like CSV, JSON, and XML. It weighs the pros and cons of these tools and offers guidelines about how to use them. 
