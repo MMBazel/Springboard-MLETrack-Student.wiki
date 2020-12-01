@@ -24,3 +24,28 @@ You’ll use the pandas data science library for data wrangling and Spark to wor
 
 In this subunit, you'll learn the skills to ensure that your data processing proceeds smoothly, including checking and cleaning raw data, dimensional reduction, and feature engineering for modeling. It is important you know all of these vital steps before you begin fitting models and tuning them. If you put garbage data in, you will get garbage results, so take some notes and prepare your data like the ingredients of a gourmet feast. In this course we do not differentiation between data pre-processing and processing. There is a bit of nuance between the two in the data science world, but for the purposes of this course you do not need to worry too much about this nuance. 
 
+***
+
+## Ch 5.2 Exploratory Data Analysis (EDA)
+
+In this subunit, you'll learn all about exploratory data analysis (EDA). EDA is a technique for summarizing the main features of a dataset without formally modeling it invented by John Tukey, who also coined the term bit. You'll learn common EDA approaches for tabular, text, and image data. You'll also learn why it is important to do this kind of analysis before any other in-depth modeling. It is a critical, but oft ignored, first step to ensure data quality and model performance. You'll also gain a feel for the data through EDA, which will help guide you through data wrangling and model selection. You can learn a lot about the distribution, outliers, missing values, and incorrect data through EDA!
+
+
+
+***
+# Ch 5.3 - Data Wrangling With Python
+
+
+In this subunit, you'll learn how to do data wrangling using Python and the Pandas library. After EDA, data wrangling is the next data related step in the machine learning pipeline. We'll discuss different data processing needs like how to handle missing data and what to do with outliers. The subunit will end with two code-along activity to help you cement your skills. 
+
+
+
+
+
+***
+
+
+
+
+***
+
