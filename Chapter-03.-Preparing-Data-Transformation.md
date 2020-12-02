@@ -38,6 +38,22 @@ Quality data gives you quality results. Many companies will provide you with ext
 
 This video compares and contrasts batching and streaming data, two ways of retrieving and processing data. These methods are vital to machine learning work, as which method you choose will dictate what kind of pipeline you build. Note: This video looks pretty interesting, should come back and re-watch.Also potentially has an interesting demo. 
 
+***
+## 3.2 - Data Access & Extraction
+
+In this subunit, you'll learn many methods to access and extract data for your models. These methods range from web-scraping through platforms like ScrappingHub to APIs and RSS. Once you grasp these methods, you'll be able to brainstorm where to extract your data when embarking on your own projects, and you'll have a better idea what kind of queries you need to run. Consider gathering your own data for your capstone!
+
+Start by pulling the GitHub repo in the first resource, where you'll find the code you need for the rest of the subunit!
+
+
+* GitHub Repository For This Subunit: [Fantastic Data and Where To Find Them: An introduction to APIs, RSS, and Scraping](https://github.com/nd1/pycon_2017)
+
+Video: [https://www.youtube.com/watch?v=A42voDYkFZw&feature=emb_err_woyt](https://www.youtube.com/watch?v=A42voDYkFZw&feature=emb_err_woyt)
+Follow the link to this GitHub repository, where you'll find the the source code and other materials for the hands-on activities in this subunit. 
+
+* Data From Web Scraping: [Intro to Web Scraping with Python and Beautiful Soup](https://www.youtube.com/watch?v=XQgXKtPSzUI&ab_channel=DataScienceDojo)
+
+There is a treasure trove of data online, if you know how gather it. In this code-along video, you'll learn how to use Python and Beautiful Soup to scrape web data.
 
 ***
 
