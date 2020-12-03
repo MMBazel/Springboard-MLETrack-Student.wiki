@@ -44,8 +44,14 @@ In this subunit, you'll learn how to do data wrangling using Python and the Pand
 
 ***
 
+# Ch 5.4 - Working with Unstructured Data
 
 
+In this subunit, we'll take a look at how to handle unstructured data. Many datasets you'll look at do not have a structured format and will require additional processing on your part, especially string data and time series data. You'll learn how to use regular expressions and other methods to clean these data. Lots of real world datasets are very messy, so this is essential knowledge. 
+
+* Regular Expressions: [Al Sweigart Yes, It's Time to Learn Regular Expressions PyCon 2017](https://www.youtube.com/watch?v=abrcJ9MpF60&feature=emb_err_woyt)
+
+A powerful tool for extracting useful insights from unstructured text data is regular expressions, or regexs, which look for outlined patterns in strings and therefore are great for pattern recognition. It will take time to master regexes, but this video will start you off by giving you a tour of Python's regex module
 
 ***
 
