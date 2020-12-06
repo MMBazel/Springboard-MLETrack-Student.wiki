@@ -42,7 +42,9 @@ Note: This video is pretty entertaining, including the little story at the begin
 
 ## 6.2 Transforming Data
 
-* 
+* Standardizing/Normalizing Data: [How, When, and Why Should You Normalize / Standardize / Rescale Your Data?](https://medium.com/towards-artificial-intelligence/how-when-and-why-should-you-normalize-standardize-rescale-your-data-3f083def38ff)
+
+In this article, you'll learn about normalization, standardization, and rescaling. It will go over how you achieve these transformation tasks, why they are necessary, and how to time them for maximum efficiency. Feel free to work along in a Jupyter notebook. Note: Just a good review on the terminology. 
 
 
 * Feature Engineering: [Automated Feature Engineering and Selection in Python](https://www.youtube.com/watch?v=4-4pKPv9lJ4&feature=emb_logo)
