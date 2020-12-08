@@ -52,3 +52,6 @@ In this article, you'll learn about normalization, standardization, and rescalin
 One of the most important tasks you'll have as a machine learning engineer is feature selection and feature engineering. Featuring engineering is as important to your success as picking the right model and hyperparameters. This resource will cover some options for automating feature engineering and selection with the autofeat library. 
 Note: She mentions some interesting packages to take a look at for projects.
 
+* Missing Value: [Handling Missing Data](https://jakevdp.github.io/PythonDataScienceHandbook/03.04-missing-values.html)
+
+You will often encounter missing data in real world datasets. There are a number of built-in pandas functions like fillna and dropna that will help you remove these values, or interpolate them. Feel free to open the notebook in Colab from the top of the page and work alongside this tutorial.
