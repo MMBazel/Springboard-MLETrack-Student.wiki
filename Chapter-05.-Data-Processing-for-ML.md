@@ -53,5 +53,23 @@ In this subunit, we'll take a look at how to handle unstructured data. Many data
 
 A powerful tool for extracting useful insights from unstructured text data is regular expressions, or regexs, which look for outlined patterns in strings and therefore are great for pattern recognition. It will take time to master regexes, but this video will start you off by giving you a tour of Python's regex module
 
+* String Operations in pandas: [Vectorized String Operations](https://nbviewer.jupyter.org/github/Springboard-CourseDev/PythonDataScienceHandbook/blob/master/notebooks/03.10-Working-With-Strings.ipynb)
+
+Handling unstructured text data — like strings — in structured data frames can sometimes get a little messy. In this resource, you'll learn how to quickly work with text data by getting a comprehensive overview of the set of vectorized string operations that is essential for wrangling real-world unstructured data. You’ll also learn about pandas string operations and how you can use them to partially clean up a very messy dataset of recipes collected from the Internet. 
+
+Please work through this article in your own Jupyter notebook
+Save your Jupyter notebook as [student name_exercise name]
+
+* Datetime Data: [Working with Time Series](https://nbviewer.jupyter.org/github/jakevdp/PythonDataScienceHandbook/blob/master/notebooks/03.11-Working-with-Time-Series.ipynb)
+
+Code along with this article! You'll learn how to use pandas's extensive tools to work with dates and time as they are commonly formatted.
+
+Please work through this article in your own Jupyter notebook
+Save your Jupyter notebook as [student name_exercise name]
+
 ***
+
+# Ch 5.5 - Data Wrangling In A SQL Database
+
+In this subunit, you'll learn how to do data wrangling directly in SQL. Often, people will import a dataset prior to processing, but depending on the size of the dataset or other considerations you may need to complete the initial stages of the data science pipeline in a SQL database environment. This subunit will walk you through that, including giving you a refresher on SQL.
 
