@@ -44,3 +44,10 @@ Note: This is a really entertaining talk and worth watching.
 Data storytelling is not about building complex, cluttered visualizations that leave your audience scratching their heads. No way. It's about providing simple, smooth stories to be consumed. This video will show you how to declutter your visualizations to make them digestible. 
 Notes: Some really good tips.  
 
+* [Storytelling with Data | Cole Nussbaumer Knaflic | Talks at Google](https://youtu.be/8EMW7io4rSI)
+
+You've got to use the right visualizations, otherwise it could be costly. This talk discusses some ways that the wrong visualizations can be misleading, and lead to bad business decisions, and also will talk about how to correct misleading visualizations.
+
+* Interactive Visualization of Big Data: [LOTCON 2016: Peter Wang, Interactive Viz of a Billion Points with Bokeh Datashader](https://www.youtube.com/watch?v=fB3cUrwxMVY)
+
+To prepare for your Capstone, pick one of the AI service providers we've covered. Run the dataset you are thinking of using for your Capstone project through the chosen service. This can be used as a great baseline in terms of accuracy for what you are wanting to model. After you do this, have a discussion about the results and the service provider with your mentor. 
