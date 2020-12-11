@@ -27,6 +27,33 @@ Here are a few questions to consider when going through this unit:
 
 ***
 
+## Ch 8.1 - Exploring GCP AI Services
+
+In this sub-unit, you'll learn about the AI services offered on Google Cloud. We'll show you a few different cloud provider, Google Cloud Services has a plethora of AI offerings. Make an account, sign up for a trial, and you'll get enough credits to proceed through this course.
+
+
+* Building Blocks Of GCP: [Google Cloud: Cloud AI building blocks](https://cloud.google.com/products/ai/building-blocks)
+
+Here's the services that Google AI provides. They offer both pre-trained models and AutoML models that you can train.  Take a few minutes to explore the options you have to play with, and watch a few of the videos. Google AI offers Computer Vision, Translation, NLP, Recommendation Systems, and many more services. 
+
+* Introduction to AI Hub: [Learn how to collaborate using AI Hub](https://aihub.cloud.google.com/u/0/)
+
+AI Hub has more information about all of the prepackaged solutions available through Google. Read through the fine details about using the services you saw in the last resource. You might find something that inspires your capstone! 
+
+Note: Come back here & review the different ideas.
+
+* Vision API: [Using the Vision API with Python](https://codelabs.developers.google.com/codelabs/cloud-vision-api-python/index.html?index=..%2F..index#0)
+
+This 12-step tutorial will walk you through setting up and accessing Google Cloud Vision's API. You'll learn how to use the API for label, text, landmark, and emotion detection.
+
+* AutoML on GCP: [Google Cloud AutoML Vision for Medical Image Classification](https://towardsdatascience.com/google-cloud-automl-vision-for-medical-image-classification-76dfbf12a77e)
+
+One of the key features that GCS provides is the ability for AutoML models to train on your data then make unique, accurate predictions. This has been a holy grail of machine learning technology, and useful to developers all over the world. This article will show you how truly revolutionary this service is by using it to classify medical images. 
+
+Note: A pretty good tutorial/example.
+
+***
+
 ## Ch 8.5 - Data storytelling
 
 In this subunit, you'll learn about the art of data storytelling. The cloud based services you've been learning about will give you great results, but you need to be able to communicate your findings effectively to an audience of your peers and company stakeholders. This is where data storytelling comes in. You'll learn many data visualization and presentation skills in this subunit!
