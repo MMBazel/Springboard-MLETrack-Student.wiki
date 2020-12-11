@@ -54,6 +54,37 @@ Note: A pretty good tutorial/example.
 
 ***
 
+## Ch 8.2 - Exploring AWS AI Services
+
+In this subunit, you'll create an Amazon Web Services account and play with some of their offerings. AWS has some of the best machine learning tools available to the public. Many of the services they provide are similar to Google AI, but there are key differences. Also, make a note of which services are in production and which are in beta testing or similar earlier stages of development. Pushing data through these services will make you feel powerful, and should give you an idea of what your capstone deliverables could look like. Just like GCP, you'll need to create a trial account before using the tools.
+
+
+* AWS As AI Services: [Explore AWS AI services](https://aws.amazon.com/machine-learning/ai-services)
+
+AWS's cocky tagline says, "No Machine Learning Experience Required." 
+
+This is only partially true, machine learning expertise may not be required, but having it will allow you to leverage these tools in a more sophisticated way. For now, just have fun exploring the available options, and later on you'll learn about how they work behind the scenes. 
+
+* Example AWS Pipeline: [How to get started with AWS AI Services](https://towardsdatascience.com/how-to-get-started-with-aws-ai-services-877883eecbe1)
+
+Calling the AI service is usually the easiest part of the job. Creating a complete, automated data pipeline for the service is more challenging, and we'll cover how to do that later in the course. This tutorial will walk you through setting up an AWS AI service so it runs every time you drop a file into the cloud storage bucket. 
+
+Note: Nice summary and example of using AWS. 
+
+* AWS Transcribe Tutorial: [Voice To Text Using AWS Transcribe With Python](https://dev.to/botreetechnologies/voice-to-text-using-aws-transcribe-with-python-1cfc)
+
+One of the biggest AI breakthroughs of the 2010s was accurate speech-to-text transcription. This is mostly due to advancement in deep learning. In this tutorial you'll use Boto3 from AWS's Software Development Kit for Python to transcribe audio samples. 
+
+Please read through this article and work through the exercise in a Jupyter notebook
+Save your Jupyter notebook as [student name_exercise name]
+
+* AWS Forecast Walk Through: [Amazon Forecast: Predicting Monthly Rainfall Patterns](https://towardsdatascience.com/amazon-forecast-predicting-monthly-rainfall-patterns-ebbb172b1182)
+
+Forecasting is one of the most sought after machine learning capabilities. People want to be able to predict the future weather, the price of stocks, or what a customer is likely to buy. This article will walk you through AWS Forecast, you can try it out with your own dataset if you'd like!
+
+
+***
+
 ## Ch 8.5 - Data storytelling
 
 In this subunit, you'll learn about the art of data storytelling. The cloud based services you've been learning about will give you great results, but you need to be able to communicate your findings effectively to an audience of your peers and company stakeholders. This is where data storytelling comes in. You'll learn many data visualization and presentation skills in this subunit!
@@ -78,3 +109,18 @@ You've got to use the right visualizations, otherwise it could be costly. This t
 * Interactive Visualization of Big Data: [LOTCON 2016: Peter Wang, Interactive Viz of a Billion Points with Bokeh Datashader](https://www.youtube.com/watch?v=fB3cUrwxMVY)
 
 To prepare for your Capstone, pick one of the AI service providers we've covered. Run the dataset you are thinking of using for your Capstone project through the chosen service. This can be used as a great baseline in terms of accuracy for what you are wanting to model. After you do this, have a discussion about the results and the service provider with your mentor. 
+
+* The Art of Effective Visualization: [The Art of Effective Visualization of Multi-dimensional Data || Strategies for Effective Data Visualization](https://towardsdatascience.com/the-art-of-effective-visualization-of-multi-dimensional-data-6c7202990c57)
+
+Data storytelling becomes challenging when you are dealing with multi-dimensional datasets with more than two attributes. In this hands-on article, you'll learn strategies for visualizing data in up to six dimensions.
+
+Note: Survey of different charts in seaborn and matplotlib. Also shows how to do a 3rd axis.
+
+
+* Effective Data Visualization: [A Comprehensive Guide to the Grammar of Graphics for Effective Visualization of Multi-dimensional Data || Learn effective strategies for leveraging a layered Grammar of Graphics framework for effective data visualization](https://towardsdatascience.com/a-comprehensive-guide-to-the-grammar-of-graphics-for-effective-visualization-of-multi-dimensional-1f92b4ed4149)
+
+This article will teach you about a layered framework for data visualizations called "The Grammar of Graphics." You'll look at the essential concepts that support the framework and discuss how you can use a layered component to build effective visualizations of multidimensional data. This article was written by Dipanjan Sarkar, who is a Springboard mentor and one of the sharp minds behind developing this course!
+
+Note: Good discussion of the hierarchy of principles when it comes to data visualization. Worth a return down the line when needing to think about viz more abstractly. Also does a walkthrough/example tutorial of plotnine. 
+
+
