@@ -48,6 +48,17 @@ To work with datasets that are a too large to fit on a local machine you need th
 
 Note: This was an okay overview.
 
+* Cloud Computing For Big Data - ML: [What are the Benefits of Machine Learning in the Cloud?](https://cloudacademy.com/blog/what-are-the-benefits-of-machine-learning-in-the-cloud/)
+
+This article will explain the benefits of running machine learning models on cloud services. You'll recap different cloud AI services like AWS, Azure, and GCP, then you'll learn how to integrate them with Python. 
+
+* Machine Learning Pipeline: 
+
+This article will introduce you to the general architecture of ML systems and how to build them. You'll walk through how the architecture helps to define business problems, collect and process data, build and deploy models, and monitor performance. You must have a systematic viewpoint to manage data and tie insights to value generating business questions. 
+
+
+
+
 
 
 ***
