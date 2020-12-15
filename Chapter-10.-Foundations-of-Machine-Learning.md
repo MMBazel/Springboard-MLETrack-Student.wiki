@@ -52,7 +52,7 @@ Note: This was an okay overview.
 
 This article will explain the benefits of running machine learning models on cloud services. You'll recap different cloud AI services like AWS, Azure, and GCP, then you'll learn how to integrate them with Python. 
 
-* Machine Learning Pipeline: 
+* Machine Learning Pipeline: [Architecting a Machine Learning Pipeline || How to build scalable Machine Learning systems — Part 2/2](https://towardsdatascience.com/architecting-a-machine-learning-pipeline-a847f094d1c7)
 
 This article will introduce you to the general architecture of ML systems and how to build them. You'll walk through how the architecture helps to define business problems, collect and process data, build and deploy models, and monitor performance. You must have a systematic viewpoint to manage data and tie insights to value generating business questions. 
 
@@ -75,3 +75,18 @@ This video will discuss common evaluation metrics used for classification and re
 Choosing the right evaluation metric for your machine learning project is crucial, as it decides which model you’ll ultimately use. Those coming to ML from software development are often self-taught, but practice exercises and competitions generally dictate the evaluation metric. In a real-world scenario, how do you choose an appropriate metric? This talk will explore the important evaluation metrics used in regression and classification tasks, their pros and cons, and how to make a smart decision.
 
 Note: This was a pretty good video on evaluation metrics. Worth rewatching again. 
+
+* Classification: The Avoid Accuracy Paradox: [Is accuracy EVERYTHING? || Various metrics to evaluate the classification model](https://towardsdatascience.com/is-accuracy-everything-96da9afd540d)
+
+Note: The post wasn't that great -- spelling was pretty atrocious. But worth coming back the just for mention of MCC.
+
+This article will describe the problem of using accuracy to evaluate a classification model, as this may not reflect predictive power. It will also address false positives and false negatives, and different metrics such as F1 score.
+
+* Regression: MAE or RMSE: [Art of Choosing Metrics in Supervised Models Part 1](https://towardsdatascience.com/art-of-choosing-metrics-in-supervised-models-part-1-f960ae46902e)
+
+This article will discuss the difference between Mean Absolute Error (MAE) and Root Mean Square Error (RMSE) when applying them to evaluate regression models. Both metrics have pros and cons in terms of evaluating the tasks that MLEs commonly perform, you must understand the nuances in order to properly determine the timing to use either metric.
+
+* Other Model Evaluation Pitfalls: [4 Reasons Your Machine Learning Model is Wrong (and How to Fix It)](https://www.kdnuggets.com/2016/12/4-reasons-machine-learning-model-wrong.html)
+
+This article will take a dive into model evaluation issues like high bias and variance, and low precision and recall. Sometimes these issues can show up even if it appears your model is performing great. This video will also make suggestions about how to vary the number of features and adjust the probability threshold to fix these issues.
+
