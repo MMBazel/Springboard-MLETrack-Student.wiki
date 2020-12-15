@@ -82,6 +82,24 @@ Save your Jupyter notebook as [student name_exercise name]
 
 Forecasting is one of the most sought after machine learning capabilities. People want to be able to predict the future weather, the price of stocks, or what a customer is likely to buy. This article will walk you through AWS Forecast, you can try it out with your own dataset if you'd like!
 
+***
+
+## Ch 8.3 - Build Versus Buy
+
+In this subunit, you'll recap the different cloud service providers and discuss when to build and when to buy an ML model.
+
+* Summary of ML/AI Service Providers: [Comparing Machine Learning as a Service: Amazon, Microsoft Azure, Google Cloud AI, IBM Watson](https://www.altexsoft.com/blog/datascience/comparing-machine-learning-as-a-service-amazon-microsoft-azure-google-cloud-ai-ibm-watson/)
+
+Note: This is pretty outdated by this point as Amazon recently announced a crazy line-up of products. 
+
+This article will give you a side-by-side comparison of the AI/ML offerings from Amazon, Google, Microsoft, and IBM's Watson - which we have not discussed thus far.
+
+* Build Versus Buy: [The build or buy decision for AI](https://heartbeat.fritz.ai/the-build-or-buy-decision-in-ai-899a13f6a01c)
+
+The intent of this unit is to show you existing tools to make your future job easier. There are many cases when building your own machine learning models, and deploying them as AI services, is preferable to using an out of the box provider. This article will give you some food for thought about when to buy and when to build.
+
+
+
 
 ***
 
