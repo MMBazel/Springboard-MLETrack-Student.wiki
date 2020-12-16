@@ -80,7 +80,7 @@ Another strong contender for the gradient boosting throne is CatBoost. Developed
 one of the most innovative tech companies in Russia, CatBoost has incredible features like
 native GPU support and lightning-fast training time.
 
-Deep Learning Libraries
+### Deep Learning Libraries
 
 * [PyTorch](https://pytorch.org/)
 PyTorch is a bright beacon of deep learning prowess, loved and lauded by machine learning
@@ -99,7 +99,7 @@ Vowpal Wabbit offers a wide range of high-speed algorithms. It is especially use
 machine learning problems where data is fed in continuously. This library is easy to miss, but
 will undoubtedly contain tools you’ll want to use over the course of your career.
 
-Computer Vision Libraries
+### Computer Vision Libraries
 
 * [OpenCV](https://opencv.org/)
 The most popular Computer Vision library is OpenCV. This library is an open-source
@@ -113,7 +113,7 @@ tools for NLP, Computer Vision, and more. User testimonial from one student says
 were able to build models with a 91% accuracy for image classification their first-day using
 fast.ai. What will you do with fast.ai today?
 
-NLP Libraries
+### NLP Libraries
 
 * [spaCy](https://spacy.io/)
 spaCy is a great starting point for NLP. The production-oriented library is able to handle reams
