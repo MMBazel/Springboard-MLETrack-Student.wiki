@@ -139,3 +139,24 @@ intimate understanding of NLP, there is no better place to start than fastText.
 Stanford is almost synonymous with machine learning excellence. After all, it’s where Andrew
 Ng based himself. The Stanford Core NLP library has more valuable tools than we can count.
 Every aspiring NLP practitioner should get used to these juicy tools.
+
+***
+
+## Ch 20.2 - Model Tuning
+So far, this course has been much more focused on training models than tuning them. Now, we'll devote this subunit to one of the best ways to increase model performance - hyperparameter tuning. Most models have many parameters that can affect overall performance, training time, or how well a model generalizes the data. This subunit will teach you about optimizing the parameters and hyperparameters of your model specifically for the problem at hand. You'll learn some of the best techniques for evaluating, selecting, and combining models. Model tuning is a vast subject that you will dedicate a large portion of your time to, so this subunit will just present some common strategies and libraries for you to dive-in to.
+
+* Introduction to Model Tuning: [Intro to Model Tuning: Grid and Random Search](https://www.kaggle.com/willkoehrsen/intro-to-model-tuning-grid-and-random-search)
+
+Note: This post is pretty amazing, probably one of the most in-depth and well-documented tutorials I've seen on the topic. Definitely need to come back to it soon. 
+
+One of the most common techniques for tuning is also one of the most common sense and basic methods: searching for the best parameters to use in the algorithm at hand. You can achieve this by searching through a grid of parameters you define, or through a random search of the space of possibilities. 
+
+* Parameters Versus Hyperparameters: [What is the Difference Between a Parameter and a Hyperparameter?](https://machinelearningmastery.com/difference-between-a-parameter-and-a-hyperparameter/)
+
+Note: This is a pretty good 
+Before you dive deeper into the topic of model tuning, let's take a second to clarify what separates hyperparameters from normal parameters. Hyperparameters are parameters whose value is set before the learning process begins, the values of regular parameters are derived via training. This article will give you a more comprehensive definition of each.
+
+
+* HyperOpt and Bayesian Optimization: [Automated Machine Learning Hyperparameter Tuning in Python || A complete walk through using Bayesian optimization for automated hyperparameter tuning in Python](https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a)
+
+The previous example demonstrated that randomly searching for the best parameters is computationally expensive. Luckily, we can use probability and the Bayesian Optimization algorithm to reduce the time it takes to find the best parameters. If you need a refresher on the Bayesian approach, refer to the subunit on Bayes methodology. 
