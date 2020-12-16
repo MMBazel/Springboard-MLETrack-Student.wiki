@@ -159,4 +159,20 @@ Before you dive deeper into the topic of model tuning, let's take a second to cl
 
 * HyperOpt and Bayesian Optimization: [Automated Machine Learning Hyperparameter Tuning in Python || A complete walk through using Bayesian optimization for automated hyperparameter tuning in Python](https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a)
 
+Note: Need to come back to this piece and re-read/consume.
+
 The previous example demonstrated that randomly searching for the best parameters is computationally expensive. Luckily, we can use probability and the Bayesian Optimization algorithm to reduce the time it takes to find the best parameters. If you need a refresher on the Bayesian approach, refer to the subunit on Bayes methodology. 
+
+
+* [scikit-optimize || Sequential model-based optimization in Python](https://scikit-optimize.github.io/stable/)
+
+Scikit-learn has a package just for Bayesian Optimization of hyperparameters - called Hyperopt. You should familiarize yourself with this library and build this kind of optimization into your workflows, as its more efficient than grid or random search. You'll be documenting what kind of model tuning you used during your Capstone - so consider this option. 
+
+* Hyperparameters Optimization in TensorFlow: [Hyperparameter Tuning with the HParams Dashboard](https://www.tensorflow.org/tensorboard/hyperparameter_tuning_with_hparams)
+
+You can easily run the code in Google Colab to try hyperparameter optimization in the Tensorflow framework.
+
+
+* Bagging: 
+
+When you've maximized your results with one model, a common technique is to then train an ensemble of models with different parameters or or portions of the data, then have these ensembles collectively decide what the best results are. This is a technique called bagging. This walkthrough tutorial on Kaggle will give you a basic overview of how to do this. 
