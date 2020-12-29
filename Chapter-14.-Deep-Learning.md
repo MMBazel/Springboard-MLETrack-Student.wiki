@@ -37,6 +37,19 @@ Note: I need to come back and really watch this video. Covered a ton of ground i
 
 When it comes to machine learning, deep learning is the sharpened point of the cutting edge. This technology is young and rapidly evolving. This video will give you an overview of how deep learning has developed, the current state-of-the art algorithms, and what new frontiers can be crossed with deep learning in the next decade.  
 
+* Deep Learning Versus Machine Learning: [Why Deep Learning over Traditional Machine Learning?](https://towardsdatascience.com/why-deep-learning-is-needed-over-traditional-machine-learning-1b6a99177063)
+
+Note: Not a great article but some useful bullet points. 
+
+Deep Learning models produce some of the most powerful and accurate results out of all machine learning techniques. However, properly training a deep learning model requires an enormous dataset, high end GPUs, and they are used to solve particular type of business problem. Training them can take weeks, but testing them can be must faster than testing a more traditional ML model.
+
+Deep learning models are able to process and interpret datasets through many layers of abstraction, where the lower layers model simpler features of the data, and each subsequent layer models more complicated features with an understanding built off of the earlier layers in a more abstract way. 
+
+***
+
+
+
+
 ***
 
 ### Ch. 14.7 - Limits & Futures of DL
