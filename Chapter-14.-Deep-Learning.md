@@ -47,7 +47,21 @@ Deep learning models are able to process and interpret datasets through many lay
 
 ***
 
+### Ch. 14.3 - Tools To Train DL Models
 
+This subunit will take a side-by-side look at two of the most popular libraries used in deep learning: TensorFlow and PyTorch. Both libraries have their advantages and weaknesses. You'll also learn how to set up Google Collab with TensorFlow and Keras, which are free tools with significant GPU processing power. 
+
+#### Resources: 
+
+* TF vs. PyTorch: [PyTorch vs TensorFlow: The Force Is Strong With Which One? | Which One You Should Learn? | Edureka | 6.S191](https://www.youtube.com/watch?v=Mn1AACvK-YI)
+
+Note: this was a pretty good short run down of the major differences. Worth re-watching again.
+
+Since TensorFlow is Google's brainchild it integrates neatly into Collab  and run easily both at scale and through Google Cloud Services. PyTorch is extremely popular because of it's flexibility and how simple it is to fine tune model training details. This video will cover why these are the go-to tools of the machine learning community.
+
+* TensorFlow with Google Colab: [Getting Started with TensorFlow in Google Colaboratory (Coding TensorFlow)](https://www.youtube.com/watch?v=PitcORQSjNM)
+
+This video will walk you through setting up Google Collab with TensorFlow and Keras.
 
 
 ***
